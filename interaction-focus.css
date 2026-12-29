@@ -1,0 +1,48 @@
+/* Pointer selection should use the control's normal styling. */
+:is(button, a[href], summary, label, [role="button"], [role="tab"]) {
+  -webkit-tap-highlight-color: transparent;
+}
+
+:is(button, a[href], summary, select, input[type="checkbox"], input[type="radio"], [role="button"], [role="tab"], [tabindex]):focus:not(:focus-visible) {
+  outline: none;
+}
+
+body .aptitude-options label:focus-within:not(:has(input:focus-visible)),
+body .hiring-upload-button:focus-within:not(:has(:focus-visible)) {
+  outline: none;
+  box-shadow: none;
+}
+
+body .provider-workspace.tests-enterprise .tests-view-tabs button.active,
+body .provider-workspace.tests-enterprise .builder-stepper button.active {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+/* The answer fill and checkmark identify selection without an extra ring. */
+body .aptitude-workspace .aptitude-options label.selected {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+body .english-choice-list label.selected {
+  border-color: transparent;
+  box-shadow: none;
+}
+
+body .aptitude-workspace .aptitude-question-grid button.current {
+  border: 1px solid transparent;
+  background: #d5e9dc;
+  box-shadow: none;
+}
+
+body .aptitude-workspace .aptitude-question-grid button.current:hover:not(:disabled) {
+  background: #cce5d5;
+  border-color: transparent;
+}
+
+body .aptitude-workspace .aptitude-question-grid button.current:focus-visible,
+body .aptitude-workspace .aptitude-options label:has(input:focus-visible) {
+  outline: 2px solid #397452;
+  outline-offset: 3px;
+}
